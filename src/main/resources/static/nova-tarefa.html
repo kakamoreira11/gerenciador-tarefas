@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incluir Nova Tarefa - Gerenciador de Tarefas</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Gerenciador de Tarefas</h1>
+            <h2>Incluir nova tarefa</h2>
+        </header>
+
+        <main>
+            <div id="mensagem" class="mensagem"></div>
+            
+            <form id="form-tarefa">
+    
+                <div class="form-group">
+                    <label for="titulo">Título *</label>
+                    <input type="text" id="titulo" name="titulo" required> 
+                    <span class="error" id="error-titulo"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="responsavel">Responsável *</label>
+                    <input type="text" id="responsavel" name="responsavel" required>
+                    <span class="error" id="error-responsavel"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="dataTermino">Data de término *</label>
+                    <input type="date" id="dataTermino" name="dataTermino" required>
+                    <span class="error" id="error-dataTermino"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="detalhamento">Detalhamento</label>
+                    <textarea id="detalhamento" name="detalhamento" rows="4"></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">Salvar</button>
+                    <a href="/index.html" class="btn-secondary">Cancelar</a>
+                </div>
+            </form>
+        </main>
+
+        <footer>
+            <p>Kauã Moreira / Catarina Camps / Turma 3B / 2025</p>
+        </footer>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

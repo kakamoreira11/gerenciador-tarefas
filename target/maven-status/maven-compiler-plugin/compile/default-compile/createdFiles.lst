@@ -1,0 +1,5 @@
+com\gerenciadortarefas\GerenciadorTarefasApplication.class
+com\gerenciadortarefas\model\Tarefa.class
+com\gerenciadortarefas\service\TarefaService.class
+com\gerenciadortarefas\controller\TarefaController.class
+com\gerenciadortarefas\repository\TarefaRepository.class
